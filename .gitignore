@@ -17,6 +17,8 @@ coverage/
 .env
 .env.local
 .env.*.local
+.env.phase4
+scripts/wallets.json
 
 # IDE
 .vscode/
